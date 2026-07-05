@@ -22,3 +22,4 @@ function fizzBuzz(start, end) {
   return arr;
 }
 console.log(fizzBuzz(15, 30));
+// this will start from 15 and end on 30
